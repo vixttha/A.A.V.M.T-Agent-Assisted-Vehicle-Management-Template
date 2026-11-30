@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "vehicle": {
+    "make": null,
+    "model": null,
+    "year": null,
+    "market": null,
+    "trim": null,
+    "powertrain": null,
+    "engine": null,
+    "transmission": null,
+    "drivetrain": null,
+    "acquisition": null
+  },
+  "distance_observations": [],
+  "sources": [],
+  "events": [],
+  "problems": [],
+  "work": [],
+  "parts": [],
+  "modifications": [],
+  "maintenance": [],
+  "handoff": {
+    "open_work_ids": [],
+    "next_actions": [],
+    "uncertainty": [],
+    "outstanding_operation_ids": []
+  },
+  "receipts": []
+}

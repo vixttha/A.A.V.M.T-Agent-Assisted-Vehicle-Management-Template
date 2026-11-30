@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "product_id": "aavmt",
+  "product_version": "v0.0.0.1",
+  "agent": "OTTO",
+  "layers": [
+    1,
+    2,
+    3
+  ],
+  "installation_id": null,
+  "repository": null,
+  "repository_id": null,
+  "branch": null,
+  "source_commit": null,
+  "target_baseline": null,
+  "source_file_blobs": {},
+  "local_deviations": [],
+  "state_path": "state/vehicle.json",
+  "authority": {
+    "mode": "read-only",
+    "delegated_scope": []
+  },
+  "lifecycle": "planned",
+  "entry_point": "AGENTS.md",
+  "verification": "VERIFY.md",
+  "notice": "NOTICE.md"
+}

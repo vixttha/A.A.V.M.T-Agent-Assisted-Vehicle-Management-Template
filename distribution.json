@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "product_id": "aavmt",
+  "version": "v0.0.0.1",
+  "agent": "OTTO",
+  "status": "candidate",
+  "source_repository": "vixttha/A.A.V.M.T-Agent-Assisted-Vehicle-Management-Template",
+  "source_revision_resolution": "Resolve externally from accepted Git commit; do not embed self SHA",
+  "reference": {
+    "repository": "vixttha/BNAI-Branch-native-agent-infrastructure",
+    "version": "v0.0.0.3.13",
+    "commit": "6a8be841910a2b957907dd969f6ff5c6420dafd1"
+  },
+  "layers": [
+    1,
+    2,
+    3
+  ],
+  "profile": "compact",
+  "required_product_files": [
+    "AGENTS.md",
+    "INSTALL.md",
+    "NOTICE.md",
+    "README.md",
+    "RECORDS.md",
+    "VERIFY.md",
+    "VERSION",
+    "distribution.json",
+    "skills/diagnostics/SKILL.md",
+    "skills/maintenance/SKILL.md",
+    "skills/mechanical-work/SKILL.md",
+    "skills/modifications/SKILL.md",
+    "skills/otto/SKILL.md",
+    "skills/parts-research/SKILL.md",
+    "skills/vehicle-knowledge/SKILL.md"
+  ],
+  "initialization": [
+    {
+      "source": "templates/installation.json",
+      "destination": "installation.json",
+      "ownership": "adopter"
+    },
+    {
+      "source": "templates/vehicle.json",
+      "destination": "state/vehicle.json",
+      "ownership": "adopter"
+    }
+  ],
+  "file_identity": "Git blob SHA at exact selected source revision; enumerate in installation preview and binding",
+  "product_ownership": "product-controlled",
+  "license_status": "not selected; distribution pending",
+  "prerequisites": [
+    "owner-approved source and reuse terms",
+    "private authorized vehicle repository",
+    "safe repository read/write interface"
+  ],
+  "optional_files": [],
+  "excluded": [
+    "development history",
+    "foreign adopter state",
+    "credentials",
+    "private records"
+  ],
+  "entry_point": "AGENTS.md",
+  "verification": "VERIFY.md",
+  "lifecycle": "INSTALL.md"
+}
